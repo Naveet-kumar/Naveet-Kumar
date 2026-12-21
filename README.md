@@ -22,7 +22,7 @@
 
 ### Toolkit
 
-**Python** · SQL · HTML · CSS · JavaScript · Git · GitHub
+**Python (Basics to Advanced)** · **MySQL** · Database Handling · DBeaver · VS Code
 
 ### About
 
